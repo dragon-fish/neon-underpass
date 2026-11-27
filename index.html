@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>雨夜 · 桥洞</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#000;font-family:-apple-system,"PingFang SC",sans-serif}
+canvas{display:block}
+#overlay{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(ellipse at center,rgba(20,5,30,.55),rgba(0,0,0,.85));color:#eee;cursor:pointer;transition:opacity .4s;user-select:none}
+#overlay.hidden{opacity:0;pointer-events:none}
+#overlay h1{font-size:64px;margin:0 0 8px;letter-spacing:.3em;color:#fff;text-shadow:0 0 12px #ff2d95,0 0 40px #ff2d95,0 0 80px #a64dff}
+#overlay .sub{color:#7fe8ff;letter-spacing:.4em;margin-bottom:40px;text-shadow:0 0 10px #00e5ff}
+#overlay .keys{line-height:2;color:#bbb;text-align:center}
+#overlay kbd{display:inline-block;min-width:22px;padding:0 6px;border:1px solid #555;border-radius:4px;color:#fff;background:#222;font-family:inherit}
+#overlay .go{margin-top:36px;color:#fff;animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.35}}
+</style>
+</head>
+<body>
+<div id="overlay">
+  <h1>雨夜·桥洞</h1>
+  <div class="sub">NEO-KOWLOON · 2087</div>
+  <div class="keys">
+    <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 移动　<kbd>Shift</kbd> 奔跑　鼠标 环视<br>
+    <kbd>L</kbd> 召唤一道闪电　<kbd>Esc</kbd> 暂停<br>
+    建议戴耳机
+  </div>
+  <div class="go">点击进入</div>
+</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

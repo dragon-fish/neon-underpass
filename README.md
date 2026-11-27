@@ -2,7 +2,7 @@
 
 一个可以自由走动的赛博朋克小箱庭：大雨夜，高架桥下的贫民窟，水帘从桥边倾泻而下，破旧的霓虹灯牌把光打在积水里。
 
-**在线体验：** https://dragon-fish.github.io/neon-underpass/
+**在线体验：** https://pages.epb.wiki/neon-underpass/
 
 ![screenshot](docs/screenshot.jpg)
 
